@@ -828,8 +828,7 @@ const router = createBrowserRouter([
 [Docs Link](https://reactrouter.com/6.30.1/start/tutorial)
 
 main.jsx
-
-```jsx
+ ```jsx
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App.jsx";
@@ -862,7 +861,7 @@ const router = createBrowserRouter([
 ]);
 ```
 
-It means when the Route is `/` then it is the Home Route, and when the page loads, we see the Home Route and then shouw the text Hello World instead of our countries page, i.e. the App component.
+It means when the Route is `/` then it is the Home Route, and when the page loads, we see the Home Route and then show the text Hello World instead of our countries page, i.e. the App component.
 
 To see the App Component, we will replace that Hello World Div with our App Component.
 
